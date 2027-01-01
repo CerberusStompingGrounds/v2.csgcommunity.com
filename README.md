@@ -24,7 +24,6 @@ Then open <https://localhost:3000>. The dev server uses `--experimental-https`, 
 | `npm run dev`   | Dev server with hot reload (Turbopack)                       |
 | `npm run build` | Production build, exported as static files to `out/`         |
 | `npm run start` | Not used: a static export has no Node server. Serve `out/` instead |
-| `npm run lint`  | ESLint with the Next.js core-web-vitals and TypeScript rules |
 | `npm run media` | Regenerates the resized AVIF images in `public/media/` (see [Media](#media)) |
 
 To preview a production build locally:
